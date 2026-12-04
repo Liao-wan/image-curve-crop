@@ -88,7 +88,7 @@ python run.py
 ### 1.3 开发者（使用 Git 克隆）
 
 ~~~powershell
-git clone https://github.com/<你的GitHub用户名>/image-curve-crop.git
+git clone https://github.com/Liao-wan/image-curve-crop.git
 cd image-curve-crop
 
 python -m venv .venv
