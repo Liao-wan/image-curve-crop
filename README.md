@@ -3,7 +3,7 @@
 > 在图片上手工描绘裂缝 / 管线 / 划痕等自由曲线，工具自动用**尽可能少的 1024×1024 轴对齐正方形**
 > 覆盖整条曲线（每个裁切框的中心都落在曲线上），人工检查微调后批量导出小图并生成 `manifest.csv`。
 > 面向 **Windows 10/11** 的**本地离线**桌面工具：不联网、不上传图片、不修改原图。
-> 仓库中含有大量AI内容
+> 仓库中含有大量AI内容。
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white">
   <img alt="Platform" src="https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D4?logo=windows">
@@ -25,7 +25,7 @@ A local, offline Windows desktop tool for labelling free-form curves (cracks, pi
 on images. It automatically covers the whole curve with the **minimum number of axis-aligned
 1024×1024 square crops — every crop centre lies on the curve** — lets you inspect and fine-tune them,
 then exports the tiles and a `manifest.csv`. Python 3.12 + PySide6 (Qt6), Chinese UI, no network
-access, original images are never modified. See [Quick start](#1-快速开始) (section 1) to run it.
+access, original images are never modified. See [Quick start](#1-快速开始) (section 1) to run it.AI inside attentionally.
 
 ---
 
