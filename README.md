@@ -12,11 +12,10 @@
   <img alt="Offline" src="https://img.shields.io/badge/Network-Offline-lightgrey">
 </p>
 
-<!-- 发布到自己的仓库后，把下面两处 <你的GitHub用户名> 换成真实用户名即可显示 CI 状态与最新版本 -->
-[![tests](https://github.com/<你的GitHub用户名>/image-curve-crop/actions/workflows/tests.yml/badge.svg)](https://github.com/<你的GitHub用户名>/image-curve-crop/actions/workflows/tests.yml)
-[![release](https://img.shields.io/github/v/release/<你的GitHub用户名>/image-curve-crop?include_prereleases&label=release)](https://github.com/<你的GitHub用户名>/image-curve-crop/releases)
 
-![界面截图](docs/screenshot.png)
+[![tests](https://github.com/Liao-wan/image-curve-crop/actions/workflows/tests.yml/badge.svg)](https://github.com/Liao-wan/image-curve-crop/actions/workflows/tests.yml)
+[![release](https://img.shields.io/github/v/release/Liao-wan/image-curve-crop?include_prereleases&label=release)](https://github.com/Liao-wan/image-curve-crop/releases)
+
 
 ---
 
