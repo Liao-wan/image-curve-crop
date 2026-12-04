@@ -1,0 +1,19 @@
+# 文本文件统一使用 LF，避免 Windows / Linux 之间的换行符噪声
+
+* text=auto eol=lf
+
+# PowerShell / 批处理保留 CRLF
+
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 二进制文件不做换行符转换，也不参与 diff
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.xlsx binary
+*.pptx binary
